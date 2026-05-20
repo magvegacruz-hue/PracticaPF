@@ -6,3 +6,7 @@
 // 4. mostrar menores de edad
 
 int edades;
+
+int[] edades = new int[25];
+
+//messi hola miguel
