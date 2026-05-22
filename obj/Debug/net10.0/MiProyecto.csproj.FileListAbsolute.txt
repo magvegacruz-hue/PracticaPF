@@ -1,0 +1,15 @@
+C:\Programacion\MiProyecto\bin\Debug\net10.0\MiProyecto.exe
+C:\Programacion\MiProyecto\bin\Debug\net10.0\MiProyecto.deps.json
+C:\Programacion\MiProyecto\bin\Debug\net10.0\MiProyecto.runtimeconfig.json
+C:\Programacion\MiProyecto\bin\Debug\net10.0\MiProyecto.dll
+C:\Programacion\MiProyecto\bin\Debug\net10.0\MiProyecto.pdb
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.AssemblyInfoInputs.cache
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.AssemblyInfo.cs
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.csproj.CoreCompileInputs.cache
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.sourcelink.json
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.dll
+C:\Programacion\MiProyecto\obj\Debug\net10.0\refint\MiProyecto.dll
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.pdb
+C:\Programacion\MiProyecto\obj\Debug\net10.0\MiProyecto.genruntimeconfig.cache
+C:\Programacion\MiProyecto\obj\Debug\net10.0\ref\MiProyecto.dll
